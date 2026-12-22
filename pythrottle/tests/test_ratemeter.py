@@ -1,3 +1,5 @@
+import os
+
 import pytest
 
 from pythrottle.rate_meter import RateMeter
@@ -6,7 +8,7 @@ from pythrottle.throttle import Throttle
 
 RATE = 1000
 INTERVAL = 2.0
-MAX_ERROR = 0.01 / 100
+MAX_ERROR = float(os.getenv("THROTTLE_TEST_MAX_ERROR", "0.01")) / 100
 
 
 @pytest.fixture(name="throttle")

@@ -5,8 +5,8 @@
 
 |pypi version| |python versions| |pipeline status| |coverage report| |docs|
 
-.. |pipeline status| image:: https://travis-ci.com/flusflas/pythrottle.svg?branch=master
-   :target: https://travis-ci.com/github/flusflas/pythrottle
+.. |pipeline status| image:: https://github.com/flusflas/pythrottle/actions/workflows/ci.yml/badge.svg?branch=master
+   :target: https://github.com/flusflas/pythrottle/actions/workflows/ci.yml
 .. |coverage report| image:: https://codecov.io/gh/flusflas/pythrottle/branch/master/graph/badge.svg
    :target: https://codecov.io/gh/flusflas/pythrottle
 .. |python versions| image:: https://img.shields.io/pypi/pyversions/pythrottle.svg

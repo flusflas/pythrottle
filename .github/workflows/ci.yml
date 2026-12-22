@@ -24,7 +24,13 @@ jobs:
         with:
           enable-cache: true
       - run: uv sync --locked --python ${{ matrix.python-version }}
-      - run: uv run pytest --cov=./pythrottle -n 4
+      - run: uv run pytest --cov=./pythrottle -n 4 --cov-report=xml
+      - if: matrix.python-version == '3.13'
+        uses: codecov/codecov-action@v5
+        with:
+          token: ${{ secrets.CODECOV_TOKEN }}
+          files: coverage.xml
+          fail_ci_if_error: false
 
   lint:
     name: Lint and docs
