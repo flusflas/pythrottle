@@ -3,8 +3,8 @@ pythrottle
 
 |pypi version| |python versions| |pipeline status| |coverage report| |docs|
 
-.. |pipeline status| image:: https://travis-ci.com/flusflas/pythrottle.svg?branch=master
-   :target: https://travis-ci.com/github/flusflas/pythrottle
+.. |pipeline status| image:: https://github.com/flusflas/pythrottle/actions/workflows/ci.yml/badge.svg?branch=master
+   :target: https://github.com/flusflas/pythrottle/actions/workflows/ci.yml
 .. |coverage report| image:: https://codecov.io/gh/flusflas/pythrottle/branch/master/graph/badge.svg
    :target: https://codecov.io/gh/flusflas/pythrottle
 .. |python versions| image:: https://img.shields.io/pypi/pyversions/pythrottle.svg
@@ -31,6 +31,20 @@ Installation
 .. code:: console
 
     $ pip install pythrottle
+
+Requires Python 3.10 or newer.
+
+Development
+~~~~~~~~~~~
+
+The project is managed with `uv <https://docs.astral.sh/uv/>`__:
+
+.. code:: console
+
+    $ uv sync                                   # create .venv with dev dependencies
+    $ THROTTLE_TEST_MAX_ERROR=0.1 uv run pytest
+    $ uv run flake8 pythrottle docs
+    $ uv run sphinx-build -W -b html docs docs/_build/html
 
 Getting started
 ---------------

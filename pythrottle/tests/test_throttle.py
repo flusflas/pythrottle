@@ -3,12 +3,10 @@ import os
 import time
 
 import pytest
-import uvloop
 
 from pythrottle.throttle import Throttle, throttle, athrottle
 from pythrottle.tests.profiler import Profiler
 
-uvloop.install()
 RATE = 10000
 MAX_ERROR = float(os.getenv("THROTTLE_TEST_MAX_ERROR", "0.03")) / 100
 TESTS_DURATION = 10
