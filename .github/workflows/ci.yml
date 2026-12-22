@@ -40,6 +40,6 @@ jobs:
       - uses: astral-sh/setup-uv@v6
         with:
           enable-cache: true
-      - run: uv sync --locked
-      - run: uv run flake8 pythrottle docs
-      - run: uv run sphinx-build -W -b html docs docs/_build/html
+      - run: uv sync --locked --python 3.13
+      - run: uv run --python 3.13 flake8 pythrottle docs
+      - run: uv run --python 3.13 sphinx-build -W -b html docs docs/_build/html

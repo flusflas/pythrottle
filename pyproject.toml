@@ -42,10 +42,12 @@ dev = [
     "uvloop>=0.21; sys_platform != 'win32'",
     "flake8>=7",
     "radon>=6",
-    "sphinx>=8",
-    "sphinx-rtd-theme>=3",
     "build>=1",
-    "twine>=6",
+    # Docs and release tooling only on 3.13+: Sphinx < 9.2 pins docutils < 0.23.1
+    # (vulnerable), and Sphinx 9.2 requires Python >= 3.13.
+    "sphinx>=9.2; python_version >= '3.13'",
+    "sphinx-rtd-theme>=3; python_version >= '3.13'",
+    "twine>=6; python_version >= '3.13'",
 ]
 
 [tool.setuptools.packages.find]
