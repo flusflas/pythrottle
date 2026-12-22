@@ -32,6 +32,20 @@ Installation
 
     $ pip install pythrottle
 
+Requires Python 3.10 or newer.
+
+Development
+~~~~~~~~~~~
+
+The project is managed with `uv <https://docs.astral.sh/uv/>`__:
+
+.. code:: console
+
+    $ uv sync                                   # create .venv with dev dependencies
+    $ THROTTLE_TEST_MAX_ERROR=0.1 uv run pytest
+    $ uv run flake8 pythrottle docs
+    $ uv run sphinx-build -W -b html docs docs/_build/html
+
 Getting started
 ---------------
 
